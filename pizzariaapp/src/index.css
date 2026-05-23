@@ -1,0 +1,85 @@
+.home{
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 20px;
+}
+
+h2{
+    text-align: center;
+}
+
+.content{
+    padding: 10px;
+}
+
+.box1{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.box12{
+    padding: 30px;
+    margin-top: 25px;
+}
+
+.box13{
+    margin-top: 40px;
+}
+
+.box2{
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 150px;
+}
+
+.box14{
+    margin-top: 60px;
+}
+
+.menuContainer{
+    padding: 10px;
+    display: flex;
+    gap : 10px;
+    justify-content: center;
+}
+
+.ingredientsContainer{
+    text-align: center;
+    margin: 30px;
+    padding: 10px;
+}
+
+.tableWrapper{
+    width: 60%;
+    margin: auto;
+}
+
+.cardContainer{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.addDelete{
+    display: flex;
+    gap: 10px;
+    border : 2px solid #ffc107;
+    border-radius: 20px;
+    width: 90px;
+    height: 30px;
+    justify-content: center;
+    align-content: center;
+    padding: auto;
+}
+
+.cartItem {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px; 
+  gap: 10px;
+}
